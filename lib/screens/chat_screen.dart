@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'package:chat_app_v1/widgets/chat_tile.dart';
 
 class ChatScreen extends StatefulWidget {
   const ChatScreen({super.key});
@@ -16,15 +17,7 @@ class _ChatScreenState extends State<ChatScreen> {
   @override
   Widget build(BuildContext context) {
     return Center( child : Container(
-            child :  Text(
-            "Chat", 
-            textAlign: TextAlign.center, 
-            style : TextStyle(
-            fontSize: 12,
-            fontWeight: FontWeight.bold,
-            color: Colors.blue,
-            ),
-            ),
+            child :  ChatBox(),
         ),
     );
   }

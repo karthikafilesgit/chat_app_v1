@@ -5,28 +5,28 @@ final List<User> dummyUsers = [
   User(
     id: "1",
     name: "John",
-    avatar: "assets/images/default_avatar.png",
+    avatar: "assets/images/john.jpg",
     status: "Available",
   ),
 
   User(
     id: "2",
     name: "Sarah",
-    avatar: "assets/images/default_avatar.png",
+    avatar: "assets/images/sarah.jpg",
     status: "Busy",
   ),
 
   User(
     id: "3",
     name: "David",
-    avatar: "assets/images/default_avatar.png",
+    avatar: "assets/images/david.jpg",
     status: "At work",
   ),
 
   User(
     id: "4",
     name: "Emma",
-    avatar: "assets/images/default_avatar.png",
+    avatar: "assets/images/emma.jpg",
     status: "Offline",
   ),
 
