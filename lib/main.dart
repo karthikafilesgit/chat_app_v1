@@ -21,7 +21,17 @@ Future<void> main() async {
     print(message.notification?.body);
   });
 
-  runApp(const MyApp());
+  //runApp(const MyApp());
+   runApp(
+    MultiProvider(
+      providers: [
+        ChangeNotifierProvider(
+          create: (_) => NavigationProvider(),
+        ),
+      ],
+      child: const MyApp(),
+    ),
+  );
 }
 Future<void> initFcm() async {
   final messaging = FirebaseMessaging.instance;
